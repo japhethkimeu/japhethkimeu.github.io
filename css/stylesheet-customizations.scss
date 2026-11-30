@@ -314,3 +314,18 @@ footer p, footer a, footer span {
   .cs-hero-img { padding-top: 96px; }
   .cs-stat-value { font-size: 1.6em; }
 }
+
+// Tags in the banner, links at the bottom (after Results)
+.cs-hero .cs-tags { margin: 0 0 14px; }
+.cs-hero .cs-tag {
+  background: rgba(255,255,255,0.16); color: #fff;
+  border: 1px solid rgba(255,255,255,0.35);
+}
+.cs-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.cs-actions-bottom {
+  margin-top: 44px; padding-top: 28px; border-top: 1px solid #e6eaed;
+}
+.cs-actions-bottom .cs-btn { color: #1a3a2e !important; border-color: #c9d3d9; }
+.cs-actions-bottom .cs-btn:hover { background: #f1f4f6; }
+.cs-actions-bottom .cs-btn-primary { color: #fff !important; background: #2e86c1; border-color: #2e86c1; }
+.cs-actions-bottom .cs-btn-primary:hover { background: #2471a3; }

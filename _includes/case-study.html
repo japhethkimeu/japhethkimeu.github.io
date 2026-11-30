@@ -10,15 +10,13 @@
     <div class="cs-kicker">
       {% if page.client %}{{ page.client }}{% if page.location %} &middot; {% endif %}{% endif %}{% if page.location %}{{ page.location }}{% endif %}
     </div>
-    <h1 class="cs-title">{{ page.title }}</h1>
-    {% if page.summary %}<p class="cs-lead">{{ page.summary }}</p>{% endif %}
-    {% if page.links %}
-    <div class="cs-actions">
-      {% for l in page.links %}
-      <a class="cs-btn{% if forloop.first %} cs-btn-primary{% endif %}" href="{{ l.url }}" target="_blank" rel="noopener"><i class="{{ l.icon | default: 'external alternate' }} icon"></i>{{ l.label }}</a>
-      {% endfor %}
+    {% if page.labels %}
+    <div class="cs-tags">
+      {% for label in page.labels %}<span class="cs-tag">{{ label }}</span>{% endfor %}
     </div>
     {% endif %}
+    <h1 class="cs-title">{{ page.title }}</h1>
+    {% if page.summary %}<p class="cs-lead">{{ page.summary }}</p>{% endif %}
   </div>
 </header>
 
@@ -56,10 +54,13 @@
     {{ content }}
   </article>
 
-  {% if page.labels %}
-  <div class="cs-tags">
-    {% for label in page.labels %}<span class="cs-tag">{{ label }}</span>{% endfor %}
-  </div>
+  {% if page.links %}
+  <section class="cs-actions cs-actions-bottom">
+      {% for l in page.links %}
+      <a class="cs-btn{% if forloop.first %} cs-btn-primary{% endif %}" href="{{ l.url }}" target="_blank" rel="noopener"><i class="{{ l.icon | default: 'external alternate' }} icon"></i>{{ l.label }}</a>
+      {% endfor %}
+  </section>
   {% endif %}
+
 
 </div>
