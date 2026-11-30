@@ -5,6 +5,8 @@ image: crop_images/classification1.PNG
 title: "Crop Area Estimation and Yield Prediction Using Remote Sensing and Regression Modelling"
 permalink: projects/Crop-production
 date: 2023-05-05
+location: "Córdoba, Argentina"
+tools: [Sentinel-2, NDVI time series, Land cover classification, Regression modelling, Ministry of Agriculture statistics]
 labels:
   - crop mapping
   - food security
@@ -12,17 +14,33 @@ labels:
   - Sentinel-2
   - climate-smart agriculture
 summary: "Crop area estimated within 18% of official statistics, and 75% of yield variation explained, from satellite imagery alone in Córdoba, Argentina. A faster, cheaper complement to farm-by-farm crop surveys."
+stats:
+  - value: "18%"
+    label: area difference vs official statistics
+  - value: "0.78"
+    label: "R² for yield prediction"
+  - value: "4"
+    label: crops mapped
+impact_title: "Why it matters"
+impact:
+  - "**Earlier, fuller crop statistics:** governments plan food security, trade and input support around crop data. A satellite estimate covers every field and can be produced during the season."
+  - "**Less reliance on slow surveys:** field officers travelling farm to farm and extrapolating from samples is slow, costly and often too coarse to rely on."
+  - "**Room to improve:** adding soil, rainfall and temperature data alongside NDVI would tighten the estimates further."
+links:
+  - label: Code
+    url: https://github.com/japhethkimeu/crop-production
+    icon: github
 ---
-## What it shows
-**Satellites can estimate how much was planted and how well it will yield, close enough to official statistics to be useful.** In Córdoba, Argentina, planted area for soybean, maize, millet and peanut came within 18% of Ministry of Agriculture figures for the 2019/20 season. A single satellite measure of crop vigour explained 75% of the variation in yield between regions.
 
-Governments plan food security, trade and input support around crop statistics. Those statistics still depend on field officers travelling farm to farm and extrapolating from samples, which is slow, costly and often too coarse to rely on. A satellite estimate covers every field and can be produced during the season, giving planners an earlier and fuller picture. Adding soil, rainfall and temperature data would tighten the estimates further.
+## The challenge
+Acreage and yield figures drive decisions across the agriculture sector. Most countries still collect them by sending field officers to farms to interview farmers, then extrapolating from samples. The results come late, cost a lot, and are often too generalised to rely on.
 
-<img class="ui image" src="../crop_images/combined1.PNG">
+## Approach
+I estimated planted area and yield for soybean, maize, millet and peanut in Córdoba for the 2019/20 season. NDVI follows the crop calendar: low from planting in September–December, peaking in mid-February, then falling as crops mature. I used Sentinel-2 imagery from the January–March peak to classify land cover and measure planted area. I then regressed mean NDVI per region against reported yields from the [Ministry of Agriculture, Livestock and Fisheries](https://datos.magyp.gob.ar/dataset).
 
-<img class="ui image" src="../crop_images/combined.PNG">
+<img src="../crop_images/combined.PNG">
 
-## How it works
-Sentinel-2 imagery from the January–March 2020 peak-greenness window, when crop NDVI is highest, classified to measure planted area. Mean NDVI per region was regressed against [Ministry of Agriculture, Livestock and Fisheries](https://datos.magyp.gob.ar/dataset) yield data (R² = 0.78, adjusted R² = 0.75), and the model was used to predict the following season's yield.
+## Results
+Estimated crop area came **within 18% of official figures**. A single satellite measure of crop vigour explained **75% of the variation in yield** between regions (R² = 0.78, adjusted R² = 0.75).
 
-Code: <a href="https://github.com/japhethkimeu/crop-production"><i class="large github icon"></i>Crop production</a>
+<img src="../crop_images/combined1.PNG">

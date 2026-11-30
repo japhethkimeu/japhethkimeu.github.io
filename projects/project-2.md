@@ -5,6 +5,7 @@ image: images/Classified11.JPG
 title: "Land Degradation Mapping Using Machine Learning and Sentinel-2 Imagery"
 permalink: projects/gully
 date: 2022-11-15
+tools: [Sentinel-2, Sen2Cor, Random Forest, Support Vector Machines]
 labels:
   - land degradation
   - machine learning
@@ -12,18 +13,34 @@ labels:
   - Sentinel-2
   - soil erosion
 summary: "Gullies, the most destructive form of soil erosion, mapped from free satellite imagery, so restoration programmes can find their worst-eroding land without walking every hillside."
+stats:
+  - value: "⅔"
+    label: "of Africa's productive land is degraded (UNCCD)"
+  - value: "46%"
+    label: of sub-Saharan degradation is caused by water erosion
+  - value: "2"
+    label: machine learning models compared
+impact_title: "Why it matters"
+impact:
+  - "**Finds the worst damage first:** gullies strip away huge volumes of soil and cut farmland out of production. Mapping them shows restoration programmes where to start."
+  - "**Scales beyond field surveys:** locating gullies on foot is slow. Free satellite imagery covers whole landscapes."
+  - "**Supports reporting:** gully maps can feed land degradation neutrality targets and track restoration over time."
+links:
+  - label: Code
+    url: https://github.com/japhethkimeu/gully_feature_mapping
+    icon: github
 ---
 
-<img class="ui medium right floated rounded image" src="../images/Classified11.JPG">
+## The challenge
+About two-thirds of Africa's productive land is degraded (UNCCD 2013), and water erosion causes 46% of land degradation in sub-Saharan Africa (Jones et al. 2013). Gullies are its most severe form, carrying off huge volumes of soil (Daba, Rieger and Strauss 2003). Restoration programmes need to know where gullies are before they can target check dams, revegetation or land-use changes. Finding them on the ground is slow and hard to scale.
 
-## What it delivers
-**A map of where land is being torn apart by gully erosion, made from satellite imagery instead of field surveys.**
+## Approach
+I atmospherically corrected Sentinel-2 imagery with Sen2Cor and digitised reference samples of gully and non-gully land. I then trained and compared two machine learning classifiers:
 
-About two-thirds of Africa's productive land is degraded (UNCCD 2013). Water erosion accounts for 46% of land degradation in sub-Saharan Africa (Jones et al. 2013). Gullies are its most severe form: they strip away huge volumes of soil and cut farmland out of production (Daba, Rieger and Strauss 2003). Restoration and soil conservation programmes need to know where gullies are before they can target check dams, revegetation or land-use changes. Finding them on foot is slow and doesn't scale.
+- **Random Forest:** an ensemble of decision trees whose combined vote outperforms any single tree (Breiman 2001)
+- **Support Vector Machines:** which find the optimal boundary separating gully from non-gully pixels (Vapnik 1982)
 
-This project shows that freely available Sentinel-2 imagery and machine learning can do that job. It produces gully maps at landscape scale that programmes can use to target restoration investment and report progress toward land degradation neutrality.
+## Results
+The classifiers produce landscape-scale maps that separate active gullies from surrounding land, from freely available imagery. That gives restoration and soil conservation programmes a starting map for targeting their work.
 
-## How it works
-Sentinel-2 imagery, atmospherically corrected with Sen2Cor, classified into gully and no-gully using Random Forest and Support Vector Machines. Both models were trained and validated on digitised reference samples.
-
-Source: <a href="https://github.com/japhethkimeu/gully_feature_mapping"><i class="large github icon"></i>gully_feature_mapping</a>
+<img src="../images/Classified11.JPG">

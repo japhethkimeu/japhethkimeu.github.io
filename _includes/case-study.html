@@ -1,0 +1,65 @@
+<!-- Case-study layout shared by project and app pages. Driven by front matter:
+     image, summary, client, location, role, tools[], stats[{value,label}], impact[], links[{label,url,icon}] -->
+{% assign cs_img = nil %}
+{% if page.image %}
+  {% if page.image contains "://" %}{% assign cs_img = page.image %}{% else %}{% assign cs_img = page.image | prepend: "/" | prepend: site.baseurl %}{% endif %}
+{% endif %}
+
+<header class="cs-hero{% if cs_img %} cs-hero-img{% endif %}"{% if cs_img %} style="background-image: linear-gradient(180deg, rgba(10,30,40,0.55) 0%, rgba(10,30,40,0.92) 100%), url('{{ cs_img }}');"{% endif %}>
+  <div class="cs-hero-inner">
+    <div class="cs-kicker">
+      {% if page.client %}{{ page.client }}{% if page.location %} &middot; {% endif %}{% endif %}{% if page.location %}{{ page.location }}{% endif %}
+    </div>
+    <h1 class="cs-title">{{ page.title }}</h1>
+    {% if page.summary %}<p class="cs-lead">{{ page.summary }}</p>{% endif %}
+    {% if page.links %}
+    <div class="cs-actions">
+      {% for l in page.links %}
+      <a class="cs-btn{% if forloop.first %} cs-btn-primary{% endif %}" href="{{ l.url }}" target="_blank" rel="noopener"><i class="{{ l.icon | default: 'external alternate' }} icon"></i>{{ l.label }}</a>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</header>
+
+<div class="cs-wrap">
+
+  {% if page.stats %}
+  <section class="cs-stats">
+    {% for s in page.stats %}
+    <div class="cs-stat">
+      <div class="cs-stat-value">{{ s.value }}</div>
+      <div class="cs-stat-label">{{ s.label }}</div>
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  <section class="cs-meta">
+    {% if page.client %}<div class="cs-meta-item"><span class="cs-meta-k">Client</span><span class="cs-meta-v">{{ page.client }}</span></div>{% endif %}
+    {% if page.location %}<div class="cs-meta-item"><span class="cs-meta-k">Location</span><span class="cs-meta-v">{{ page.location }}</span></div>{% endif %}
+    <div class="cs-meta-item"><span class="cs-meta-k">Year</span><span class="cs-meta-v">{{ page.date | date: "%Y" }}</span></div>
+    {% if page.role %}<div class="cs-meta-item"><span class="cs-meta-k">Role</span><span class="cs-meta-v">{{ page.role }}</span></div>{% endif %}
+    {% if page.tools %}<div class="cs-meta-item cs-meta-wide"><span class="cs-meta-k">Tools &amp; data</span><span class="cs-meta-v">{{ page.tools | join: " &middot; " }}</span></div>{% endif %}
+  </section>
+
+  {% if page.impact %}
+  <section class="cs-impact">
+    <h2 class="cs-impact-title"><i class="chart line icon"></i>{{ page.impact_title | default: "Impact" }}</h2>
+    <ul>
+      {% for i in page.impact %}<li><i class="check circle icon"></i><span>{{ i | markdownify | remove: "<p>" | remove: "</p>" }}</span></li>{% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  <article class="cs-content">
+    {{ content }}
+  </article>
+
+  {% if page.labels %}
+  <div class="cs-tags">
+    {% for label in page.labels %}<span class="cs-tag">{{ label }}</span>{% endfor %}
+  </div>
+  {% endif %}
+
+</div>
