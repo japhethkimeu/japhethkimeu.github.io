@@ -3,7 +3,7 @@
 {% if talks.size > 0 %}
 <div class="talks-section">
   <h3 class="talks-heading">Recent Talks</h3>
-  <div class="ui two stackable cards">
+  <div class="ui four stackable cards">
     {% for t in talks limit: 4 %}
     <div class="card talk-card">
       {% if t.image %}

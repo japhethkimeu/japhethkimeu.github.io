@@ -358,5 +358,6 @@ footer p, footer a, footer span {
 .talk-card .description { font-size: 0.85em; color: #555; line-height: 1.5; margin-top: 8px !important; }
 .talk-card .extra.content .button { margin: 2px 4px 2px 0 !important; }
 @media (max-width: 640px) { .talks-section { padding: 24px 16px 32px; } }
-.talks-section .ui.two.cards { max-width: 1000px; margin-left: auto; margin-right: auto; }
-.talks-section .talk-image img, .talks-section .talk-banner { height: 220px !important; }
+.talks-section .talk-image img, .talks-section .talk-banner { height: 180px !important; }
+.talk-card .extra.content { display: flex; flex-wrap: wrap; gap: 6px; }
+.talk-card .extra.content .button { margin: 0 !important; padding: 0.7em 0.9em !important; font-size: 0.8em !important; }
