@@ -1,0 +1,32 @@
+<!-- Recent Talks — driven by _data/talks.yml (newest first by date) -->
+{% assign talks = site.data.talks | sort: "date" | reverse %}
+{% if talks.size > 0 %}
+<div class="talks-section">
+  <h3 class="talks-heading">Recent Talks</h3>
+  <div class="ui two stackable cards">
+    {% for t in talks limit: 4 %}
+    <div class="card talk-card">
+      {% if t.image %}
+      <div class="image talk-image"><img src="{{ site.baseurl }}/{{ t.image }}" alt="{{ t.event }}"{% if t.image_position %} style="object-position: {{ t.image_position }};"{% endif %}></div>
+      {% else %}
+      <div class="talk-banner talk-{{ t.role | downcase }}">
+        <i class="{{ t.icon | default: 'microphone' }} icon"></i>
+        <span>{{ t.type }}</span>
+      </div>
+      {% endif %}
+      <div class="content">
+        <div class="talk-kicker">{{ t.role }} &middot; {{ t.date | date: "%b %Y" }}</div>
+        <div class="header">{{ t.title }}</div>
+        <div class="meta">{{ t.event }} &mdash; {{ t.location }}</div>
+        <div class="description">{{ t.summary }}</div>
+      </div>
+      {% if t.links.size > 0 %}
+      <div class="extra content">
+        {% for l in t.links %}<a href="{{ l.url }}" target="_blank" rel="noopener"><button class="ui basic small button">{{ l.label }} &rarr;</button></a>{% endfor %}
+      </div>
+      {% endif %}
+    </div>
+    {% endfor %}
+  </div>
+</div>
+{% endif %}

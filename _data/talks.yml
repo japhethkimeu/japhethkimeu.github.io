@@ -1,0 +1,61 @@
+# Talks, panels and podcasts — newest first. Shown in "Recent Talks" on the homepage.
+# Fields: type, role, date, event, location, title, summary, image (optional), links [{label, url}]
+- type: Plenary panel
+  role: Moderator
+  date: 2026-06-17
+  event: Agritec Africa 2026
+  location: KICC, Nairobi
+  icon: users
+  image: images/talks/agritec-2026.jpg
+  image_position: "20% 45%"
+  title: "Connected Intelligence: Scaling AI, Autonomous Machinery & Verifiable Data for Climate-Resilient Agriculture"
+  summary: "Moderated a five-person plenary. The technology is ready; what's missing is the policy, institutions and finance to absorb it. Verifiability isn't a technical feature, it's an institutional and financial prerequisite."
+  links:
+    - label: View post
+      url: https://lnkd.in/p/dY8XreSF
+
+- type: Conference panel
+  role: Panellist
+  date: 2026-08-20
+  event: Africa Food Show Kenya 2026
+  location: KICC, Nairobi
+  icon: users
+  image: images/talks/afs-2026-panel.jpg
+  image_position: "50% 30%"
+  title: "Harnessing Science, Research, Innovation and Technology to Accelerate Agrifood Systems Transformation for Healthy Diets"
+  summary: "Panellist for FAO Kenya, bringing the geospatial, data and AI perspective: how soil data and digital tools can move agrifood systems from seed to plate toward healthier diets."
+  links:
+    - label: View post
+      url: https://lnkd.in/p/dHiDFCXk
+
+- type: Conference presentation
+  role: Speaker
+  date: 2026-08-19
+  event: Africa Food Show Kenya 2026
+  location: KICC, Nairobi
+  icon: microphone
+  image: images/talks/afs-2026.jpg
+  image_position: "50% 30%"
+  title: "From the Soil to Healthy Diets: SoilFER Project Kenya"
+  summary: "How soil data, geospatial mapping and AI guide better fertiliser decisions, healthier soils and more nutritious food. Soil is where the food system conversation should start, not end."
+  links:
+    - label: Event post
+      url: https://www.linkedin.com/feed/update/urn:li:activity:7496831464936878080/
+    - label: My reflections
+      url: https://www.linkedin.com/feed/update/urn:li:activity:7497576513853374464/
+
+- type: Podcast
+  role: Guest
+  date: 2026-09-17
+  event: The Impact Equation
+  location: with Airbus Foundation & Connected Conservation Foundation
+  icon: headphone
+  image: images/talks/impact-equation-2026.jpg
+  image_position: "50% 38%"
+  title: "How Space Tech Is Saving the Earth's Wildlife"
+  summary: "Why Earth observation only matters when it leads to action, and why the hardest part of conservation mapping is what comes after the map is made."
+  links:
+    - label: Listen
+      url: https://theimpactequation.substack.com/p/how-space-tech-is-saving-the-earths
+    - label: My reflections
+      url: https://www.linkedin.com/feed/update/urn:li:activity:7506648367716876288/
