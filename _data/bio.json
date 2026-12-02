@@ -200,11 +200,18 @@
   ],
   "advisory": [
     {
-      "role": "Lead Judge, Satellites for Biodiversity Award",
-      "organization": "Connected Conservation Foundation & Airbus Foundation",
-      "startDate": "2023",
-      "endDate": "Present",
-      "summary": "Evaluating innovative applications of satellite earth observation for biodiversity conservation outcomes across Africa and beyond."
+      "role": "Speaker, \"From the Soil to Healthy Diets: SoilFER Project Kenya\"",
+      "organization": "Africa Food Show Kenya 2026, Nairobi",
+      "startDate": "2026",
+      "endDate": "",
+      "summary": "Presented FAO's SoilFER Project Kenya on the conference stage, showing how soil data, geospatial mapping and AI guide better fertiliser decisions, healthier soils and more nutritious food."
+    },
+    {
+      "role": "Panellist, \"Harnessing Science, Research, Innovation and Technology to Accelerate Agrifood Systems Transformation for Healthy Diets\"",
+      "organization": "Africa Food Show Kenya 2026, Nairobi",
+      "startDate": "2026",
+      "endDate": "",
+      "summary": "Represented FAO Kenya on a conference panel, bringing the geospatial, data and AI perspective on how soil data and digital tools can drive agrifood systems transformation for healthier diets."
     },
     {
       "role": "Plenary Moderator, \"Connected Intelligence\"",
@@ -219,6 +226,13 @@
       "startDate": "2026",
       "endDate": "",
       "summary": "Discussing the role of earth observation and AI in advancing conservation outcomes across Africa's critical wildlife corridors and landscapes."
+    },
+    {
+      "role": "Lead Judge, Satellites for Biodiversity Award",
+      "organization": "Connected Conservation Foundation & Airbus Foundation",
+      "startDate": "2023",
+      "endDate": "Present",
+      "summary": "Evaluating innovative applications of satellite earth observation for biodiversity conservation outcomes across Africa and beyond."
     }
   ],
   "memberships": [
