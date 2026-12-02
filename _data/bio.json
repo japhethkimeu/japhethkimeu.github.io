@@ -124,32 +124,33 @@
   "work": [
     {
       "company": "Food and Agriculture Organization of the United Nations (FAO)",
-      "position": "Technical Lead - Geospatial & AI",
+      "position": "Geospatial & AI Technical Lead",
       "website": "https://www.fao.org",
       "startDate": "2025-12-01",
       "endDate": "Present",
       "summary": "FAO SoilFER Project, Kenya",
       "highlights": [
-        "Leading design and implementation of geospatial and ML workflows for land cover mapping, climate-smart agriculture, and improved livelihoods across Kenya.",
-        "Developing crop suitability models and soil property maps integrating soil, climate, and terrain data to inform evidence-based agricultural planning and fertilizer recommendations.",
-        "Leading design and development of the National Soil Information System (NSIS) and a three-tier Decision Support System providing advisory outputs for policy, extension services, and smallholder farmers.",
-        "Producing technical reports, thematic maps, and knowledge products on crop suitability, land cover, and digital soil mapping to support stakeholder engagement at national and regional levels.",
-        "Strengthening capacity of government agencies including DRSRS and KALRO through targeted training on digital soil mapping, land cover assessment, and soil information systems."
+        "Coordinating national geospatial and AI initiatives under SoilFER, including an AI-enabled soil decision-support system that gives agricultural planning recommendations at 3 levels: national, extension and farmer.",
+        "Leading the development and modelling of soil property maps, nutrient budget maps, land cover and crop suitability maps using AI, to guide fertiliser recommendations, crop planning and land-use decisions.",
+        "Coordinating Kenya's national soil sampling campaign of 3,600+ sites across 45 counties, supervising a team of 30+ soil surveyors from partner institutions and designing the digital field data collection forms.",
+        "Overseeing the harmonisation of all of Kenya's legacy soil data, fragmented across 10+ institutions, into a single database for the National Soil Information System (NSIS).",
+        "Leading strategic partnerships and stakeholder collaboration with government institutions including KALRO, DRSRS and the Ministry of Agriculture, as well as counties, research institutions and development partners, to create sustainable soil data infrastructure.",
+        "Training 60+ technical staff from partner institutions in land cover mapping, crop suitability and digital soil mapping, building lasting in-house capacity."
       ]
     },
     {
-      "company": "Center for International Forestry Research \u2013 World Agroforestry Centre (CIFOR-ICRAF)",
+      "company": "Center for International Forestry Research – World Agroforestry Centre (CIFOR-ICRAF)",
       "position": "Technical Lead, GIS & Remote Sensing",
       "website": "https://www.cifor-icraf.org",
-      "startDate": "2024-01-01",
+      "startDate": "2024-02-01",
       "endDate": "2025-12-31",
       "summary": "",
       "highlights": [
-        "Led carbon baseline establishment and sequestration monitoring using satellite-derived biomass and vegetation indices, generating audit-ready evidence streams to support carbon credit issuance for smallholder restoration participants across East and Southern Africa.",
-        "Designed and operationalized digital MRV workflows generating spatial evidence of ecosystem service delivery including vegetation recovery, soil cover improvement, and land degradation reversal, supporting PES decisions and donor reporting.",
-        "Translated geospatial monitoring into credible verification reports, enabling investors to make timely financing and disbursement decisions within operational timelines.",
-        "Tracked and verified farmer activities across carbon, compliance, and ecosystem services by linking farmer enrolment and plot-level data to repeatable geospatial monitoring signals.",
-        "Implemented earth observation and machine learning monitoring across restoration sites, flagging underperforming areas and guiding field verification teams across six countries."
+        "Led regional geospatial and digital MRV (dMRV) for the Restore Africa programme across 6 countries, targeting the restoration of 1.9 million hectares and the capture of 90 million tonnes of CO₂e by 2050, while supporting 1.5 million smallholder farmers.",
+        "Led geospatial and dMRV for the GenZero-funded Restoring Trees and Livelihoods project in Kitui and Baringo counties, Kenya, targeting 32,500 hectares restored, 2.1 million trees grown and 30,000 households supported, with around 1.3 million tonnes of CO₂e sequestered and 647,000 tonnes converted into certified carbon credits.",
+        "Coordinated and trained 50+ technical and field officers in digital data collection and monitoring, to target restoration investments, track implementation and assess restoration outcomes.",
+        "Developed the <a href=\"https://kimeu.users.earthengine.app/view/resaf-decision-support-tool\" target=\"_blank\" rel=\"noopener\">Restore Africa Decision Support Tool</a>, adopted by 13 implementing partners in Kenya, Malawi and Uganda to screen restoration sites, project carbon and investment returns, and de-risk restoration investments.",
+        "Strengthened technical collaboration across 20+ implementing partners and contributed to resource mobilisation for new restoration initiatives."
       ]
     },
     {
@@ -160,26 +161,26 @@
       "endDate": "Present",
       "summary": "",
       "highlights": [
-        "Lead geospatial analysis and earth observation work across a portfolio of critical wildlife corridors and conservation landscapes globally.",
-        "Apply AI/ML and very high-resolution satellite imagery to biodiversity monitoring, habitat change detection, and invasive species mapping.",
-        "Support the Interconnected Earth programme, designing spatial frameworks for ecologically linked landscape conservation across multiple sites.",
-        "Collaborate with the Airbus Foundation on the Satellites for Biodiversity programme, supporting imagery access, analysis pipelines, and programme design.",
-        "Serve as lead judge on the Satellites for Biodiversity Award, evaluating innovative uses of satellite data for conservation outcomes globally."
+        "Coordinating global conservation programmes with the Airbus Foundation, supporting 30+ partners across Africa, Asia and South America in adopting geospatial, AI and IoT technologies.",
+        "Supporting conservation partners with AI-driven mapping and modelling for habitat, species and threat monitoring, to inform corridor planning, human-wildlife conflict mitigation and land-use decisions.",
+        "Building partners' capacity to apply very high-resolution Airbus satellite imagery and AI to conservation challenges, including through the Pixels to Practice training programme.",
+        "Lead judge, Satellites for Biodiversity Award, evaluating 400+ applications across four rounds since 2023.",
+        "Driving programme strategy and partnerships, including design of the Interconnected Earth framework with the Airbus Foundation."
       ]
     },
     {
-      "company": "Food and Agriculture Organization of the United Nations (FAO) \u2014 SWALIM",
+      "company": "Food and Agriculture Organization of the United Nations (FAO) — SWALIM",
       "position": "GIS Specialist",
       "website": "https://www.faoswalim.org",
       "startDate": "2021-01-01",
-      "endDate": "2024-01-31",
+      "endDate": "2024-02-29",
       "summary": "FAO Somalia Water and Land Information Management",
       "highlights": [
-        "Conducted spatial assessments of GIS datasets to identify gaps and define requirements for land and forest monitoring across Somalia.",
-        "Coordinated multi-stakeholder partnerships with line ministries and UN agencies to align natural resource monitoring with drought response and sustainable land management.",
-        "Led capacity development through technical training on GIS, institutionalizing expertise in sustainable agriculture and food security within government ministries.",
-        "Produced policy-relevant maps and technical reports guiding land use planning, drought monitoring, and nature-based climate adaptation programmes.",
-        "Designed and implemented a national land monitoring dashboard enabling systematic tracking of deforestation, land degradation, and LULC change."
+        "Led geospatial support to FAO programmes in Somalia, working with government institutions in a fragile and conflict-affected context to strengthen land and natural resource information for planning, early warning and food security.",
+        "Coordinated the development of Somalia's national Land Cover Reference System.",
+        "Supported the setting of Somalia's national Land Degradation Neutrality targets under the UNCCD, using Trends.Earth.",
+        "Designed and implemented a national land monitoring dashboard to track deforestation, land degradation and land use change.",
+        "Trained government staff in GIS and remote sensing, and produced policy-relevant maps and technical reports, including a published FAO technical report, guiding land use planning, drought monitoring and climate adaptation."
       ]
     },
     {
