@@ -247,12 +247,24 @@
   ],
   "certifications": [
     {
+      "name": "Stakeholder Engagement with Evidence",
+      "issuer": "Landscape Alliance | CIFOR-ICRAF"
+    },
+    {
+      "name": "Biodiversity Finance: Designing and Implementing Finance Plans for Nature",
+      "issuer": "UNDP"
+    },
+    {
       "name": "Spatial Data Science: The New Frontier in Analytics",
-      "issuer": "ESRI"
+      "issuer": "Esri"
     },
     {
       "name": "Machine Learning",
-      "issuer": "Coursera"
+      "issuer": "Stanford University"
+    },
+    {
+      "name": "Neural Networks and Deep Learning",
+      "issuer": "DeepLearning.AI"
     },
     {
       "name": "Global Standard for Nature-based Solutions",
