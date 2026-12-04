@@ -130,7 +130,7 @@
       "endDate": "Present",
       "summary": "FAO SoilFER Project, Kenya",
       "highlights": [
-        "Coordinating national geospatial and AI initiatives under SoilFER, including an AI-enabled soil decision-support system that gives agricultural planning recommendations at 3 levels: national, extension and farmer.",
+        "Coordinating national geospatial and AI initiatives under SoilFER, including an <a href=\"https://huggingface.co/spaces/kimeujapheth/kenya-soil-advisor\" target=\"_blank\" rel=\"noopener\">AI-enabled soil decision-support system</a> that gives agricultural planning recommendations at 3 levels: national, extension and farmer.",
         "Leading the development and modelling of soil property maps, nutrient budget maps, land cover and crop suitability maps using AI, to guide fertiliser recommendations, crop planning and land-use decisions.",
         "Coordinating Kenya's national soil sampling campaign of 3,600+ sites across 45 counties, supervising a team of 30+ soil surveyors from partner institutions and designing the digital field data collection forms.",
         "Overseeing the harmonisation of all of Kenya's legacy soil data, fragmented across 10+ institutions, into a single database for the National Soil Information System (NSIS).",
